@@ -1,0 +1,42 @@
+﻿# Visual Studio
+.vs/
+*.user
+*.suo
+
+# .NET generated files
+**/bin/
+**/obj/
+
+# React generated files and dependencies
+**/node_modules/
+**/dist/
+
+# Test output
+**/TestResults/
+**/coverage/
+
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+secrets.json
+*.pfx
+*.p12
+*.key
+*.pem
+
+# Local deployment output and machine-specific configuration
+/deployment/
+
+# Local database and log files
+*.log
+*.mdf
+*.ldf
+
+# API local connection string
+/SchoolManagement.DBFirst.API/appsettings.json
+
+# Temporary backups and local test output
+*.backup
+*.before-deployment
+admin-test-results.txt

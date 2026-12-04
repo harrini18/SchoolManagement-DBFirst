@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37516.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SchoolManagement.DBFirst.API", "SchoolManagement.DBFirst.API\SchoolManagement.DBFirst.API.csproj", "{DE6AE3ED-7C09-4729-8719-70A4C3A6A389}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SchoolManagement.DBFirst.Tests", "SchoolManagement.DBFirst.Tests\SchoolManagement.DBFirst.Tests.csproj", "{D0E42B4A-ECE3-457A-BEF7-8000648B2841}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DE6AE3ED-7C09-4729-8719-70A4C3A6A389}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DE6AE3ED-7C09-4729-8719-70A4C3A6A389}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DE6AE3ED-7C09-4729-8719-70A4C3A6A389}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DE6AE3ED-7C09-4729-8719-70A4C3A6A389}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D0E42B4A-ECE3-457A-BEF7-8000648B2841}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D0E42B4A-ECE3-457A-BEF7-8000648B2841}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D0E42B4A-ECE3-457A-BEF7-8000648B2841}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D0E42B4A-ECE3-457A-BEF7-8000648B2841}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {24E2E176-D9CA-435C-86E7-212356F78078}
+	EndGlobalSection
+EndGlobal
