@@ -2,8 +2,8 @@
 import { useEffect, useMemo, useState } from 'react'
 import axios from 'axios'
 import './App.css'
-import TeacherDashboard from './components/TeacherDashboard'
-import AdminDashboard from './components/AdminDashboard'
+import TeacherDashboard from "./Components/TeacherDashboard";
+import AdminDashboard from "./Components/AdminDashboard";
 
 const api = axios.create({
     baseURL: '/api',
